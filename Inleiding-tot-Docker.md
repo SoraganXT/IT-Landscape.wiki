@@ -19,7 +19,7 @@ Docker is een platform dat ontwikkelaars de mogelijkheid biedt om applicaties in
 
 Docker bestaat sinds 2008 en is door dotCloud in Parijs bedacht. In 2013 publiceerde dotCloud het project als open source en werd Docker snel populair. Ook waren inmiddels “big players” zoals Microsoft, Red Hat en Amazon overtuigd van Docker en boden ondersteuning aan. In 2015 werd de start-up al op meer dan 1 miljard dollar gewaardeerd. Het bedrijf richtte zich sinds 2019 op hulpprogramma’s voor ontwikkelaars zoals Docker Desktop en Docker Hub en heeft de businesskant van de software aan Mirantis verkocht. In 2021 is Docker Business voor grotere bedrijven gelanceerd. Vandaag de dag is Docker een essentieel bestanddeel voor IT-oplossingen. Het platform vind je vaak in DevOps-teams, CI/CD-omgevingen, cloudplatforms en bij de ontwikkeling van microservices. Met Docker werken ontwikkelaars niet alleen efficiënter, maar ook gemakkelijker. 
 
-2.Installatie-instructies
+## Installatie-instructies
 
 1. Je moet je navigeren naar de website https://www.docker.com/101-tutorial/ , Hier moet je op download docker desktop drukken.
 
@@ -67,7 +67,29 @@ Docker bestaat sinds 2008 en is door dotCloud in Parijs bedacht. In 2013 publice
 ![ingelogd](https://github.com/user-attachments/assets/6fef8ac5-4a8c-4a57-949d-5c8ea22bd217)
 
 
-3.Basis Commando's
-
+## Basis Commando's
+Nu gaan we het hebben over wat basiscommando' die je helpen met docker werken.
 ![basis-programmeren](https://github.com/user-attachments/assets/5b7a783f-5483-406a-aed9-74e0985e3031)
+
+1.  dit commando `docker run -dp 80:80 docker/getting-started` zal een image maken en pullen van docker. na dat je dit commando hebt uitgevoerd kun je naar deze site gaan http://localhost/ , en dan krijg je de grote Wiki van docker zelf.
+
+![{0D1EA3E6-52C5-47CC-A320-BB815EC1162A}](https://github.com/user-attachments/assets/f6200163-8b90-44d8-a90c-5013e9c2e353)
+
+2. dit commando `docker version` geeft je weer welke versie je docker is.
+
+![{3B3BE177-0ACE-422B-9FB7-61F250F84FB9}](https://github.com/user-attachments/assets/2a76fb1c-6e41-49c5-b802-b6810c5e3702)
+
+3. Dit commando `docker images` Kun je bekijken welke images je hebt.
+
+![{C45742AB-8030-4B1B-AC49-9A1B74C13BFF}](https://github.com/user-attachments/assets/64778dd8-bed5-4516-b7b8-6bb031f63b6d)
+
+4. dit commando `docker --help` Geeft je alle docker commandos en uitleg. dit is zeer handig
+
+![{1F40E9AD-1F09-4E9D-9B70-E87D76374290}](https://github.com/user-attachments/assets/e874d309-565f-4f2e-9172-90fcd72c5fe5)
+
+5. dit commando `docker ps` zie je welke images aan het runnen zijn
+
+![{D277E800-83A7-48EC-9565-1E8844AED91C}](https://github.com/user-attachments/assets/03b0e088-e269-4aa3-9bd7-bad157366fd8)
+
+
 
