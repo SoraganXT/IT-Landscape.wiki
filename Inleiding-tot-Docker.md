@@ -129,28 +129,49 @@ hierdoor moet je niet continue docker run commandos uitvoeren.
 je kunt dus met docker compose met 1 commando u hele aplicatie laten opstarten dus website en database etc.
 een voorbeeld va neen docker compose file is 
 
-`version: '3.9'
 
-services:
-  web:
-    build: .
-    ports:
-      - "5000:5000"
-    volumes:
-      - .:/app
-    depends_on:
-      - mongo
-    environment:
-      - MONGO_URI=mongodb://mongo:27017/mydatabase
 
-  mongo:
-    image: mongo:6
-    ports:
-      - "27017:27017"
-    volumes:
-      - mongo-data:/data/db
+`version: '3.9'`
 
-volumes:
-  mongo-data:`
+`services:`
+
+  `web:`
+
+    `build: .`
+
+    `ports:`
+
+      `- "5000:5000"`
+
+    `volumes:`
+
+      `- .:/app`
+
+    `depends_on:`
+
+      `- mongo`
+
+    `environment:`
+
+      `- MONGO_URI=mongodb://mongo:27017/mydatabase`
+
+
+  `mongo:`
+
+    `image: mongo:6`
+
+    `ports:`
+
+      `- "27017:27017"`
+
+    `volumes:`
+
+      `- mongo-data:/data/db`
+
+`volumes:`
+
+  `mongo-data:`
+
+
 
 hier zie je talloze uitelg over de docker compose file zoals de versie , welke poort , welke direction (APP) , alle services. ETC ..
