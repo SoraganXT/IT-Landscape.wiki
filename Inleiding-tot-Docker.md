@@ -91,5 +91,35 @@ Nu gaan we het hebben over wat basiscommando' die je helpen met docker werken.
 
 ![{D277E800-83A7-48EC-9565-1E8844AED91C}](https://github.com/user-attachments/assets/03b0e088-e269-4aa3-9bd7-bad157366fd8)
 
+## Dockerfile
+Een dockerfile is een text bestand die je kan aanmaken in visual studio code. het doel van dit text-bestand is om als een blueprint zicht te gedragen.
+Hierin bevat dus informatie :
+welke basis-image gebruikt moet worden. 
+Welke bestanden moeten worden gekopieerd.
+Welke commando’s moet worden uitgevoerd .
+Wat het startcommando is als de container draait.
+Het is dus een soort blueprint waarin alles zit voor een docker image mee te maken en te runnen.
 
+Zo ziet een Dockerfile eruit :
+![{1686641A-6669-4B05-80C9-E65D211CB168}](https://github.com/user-attachments/assets/c1682b4e-e3b3-4014-83fd-cd4852259dee)
+
+uitleg lijn per lijn 
+
+`FROM python:3.10`
+gebruikt de officiele python image van docker
+
+`WORKDIR /app`
+zorgt ervoor dat de werkmap naar APP wordt gezet
+
+`COPY helloworld.txt .`
+zal helloworld.txt naar de container kopieren
+
+`RUN pip install -r helloworld.txt`
+installeert alle nodige python librarys vanuit de helloworld.txt
+
+`COPY . .`
+dit kopieert al de rest van files of code naar de container
+
+`CMD ["python", "main.py"]`
+dit zal er voor zorgen dat als we het opstarten  main.py zal gebruiken.
 
