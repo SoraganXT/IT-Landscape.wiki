@@ -123,3 +123,34 @@ dit kopieert al de rest van files of code naar de container
 `CMD ["python", "main.py"]`
 dit zal er voor zorgen dat als we het opstarten  main.py zal gebruiken.
 
+## docker compose
+Met docker compose kun je meerdere docker  containers opstarten met 1 bestand.
+hierdoor moet je niet continue docker run commandos uitvoeren.
+je kunt dus met docker compose met 1 commando u hele aplicatie laten opstarten dus website en database etc.
+een voorbeeld va neen docker compose file is 
+
+`version: '3.9'
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app
+    depends_on:
+      - mongo
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/mydatabase
+
+  mongo:
+    image: mongo:6
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:`
+
+hier zie je talloze uitelg over de docker compose file zoals de versie , welke poort , welke direction (APP) , alle services. ETC ..
