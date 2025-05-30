@@ -21,7 +21,51 @@ Docker bestaat sinds 2008 en is door dotCloud in Parijs bedacht. In 2013 publice
 
 2.Installatie-instructies
 
-// screenshots wanneer instaleren
+1. Je moet je navigeren naar de website https://www.docker.com/101-tutorial/ , Hier moet je op download docker desktop drukken.
+
+![docker website 1](https://github.com/user-attachments/assets/00cd8e91-7c34-4277-8529-981b42597b88)
+
+2. Kies de download voor je bestuursysteem, voor de meeste windows systemen zal dit de AMD version zijn.
+
+![docker website 2](https://github.com/user-attachments/assets/afb9f2dd-c19f-4e70-b6b5-88df857a5003)
+
+3. Hier mag je aanvinken dat het een desktop extensie aanmaakt en op oke drukken.
+
+![docker instalation 1](https://github.com/user-attachments/assets/7121eabc-fced-45c8-9144-34b0e222361e)
+
+4. Nu even geduld.. Het programma is zich aan het installeren
+
+![docker instaleren](https://github.com/user-attachments/assets/f20259a6-3455-4e33-9725-fd58c12e3469)
+
+5. Het kan mogelijk zijn dat je uw PC zal moeten herstarten.
+
+![pc restart](https://github.com/user-attachments/assets/33896210-3f47-4461-9307-235567a65bb5)
+
+6. Eens je je pc hebt herstart, mag je akkoord gaan met hun beleid.
+
+![docker subscription accept](https://github.com/user-attachments/assets/c907b1d9-cc34-47d5-bc42-8e926eed7bc8)
+
+7. Het kan ook zijn dat je een popup krijgt van je CMD, hier moet je accepteren om het linux gedeelte van windows te instaleren.
+
+![subsysteemlinuxvoor windows](https://github.com/user-attachments/assets/b921ab10-daf3-4989-8a84-22d7d2e06586)
+
+8. Kies bij dit scherm voor de standaart algemene instellingen.
+
+![recommended settings](https://github.com/user-attachments/assets/6e73c56e-0e47-4cc1-aa94-f7267390da6e)
+
+9. Hier krijg je het scherm voor inteloggen of een account te maken. Kies hiervoor voor welke instantie je dit account gaat gebruiken (Werk of individu).
+
+![inlog sherm](https://github.com/user-attachments/assets/30d4dcf3-d9cc-4550-8539-e7dcb8ce05d1)
+
+10. Docker stuurt je naar google om een account aan te maken of om inteloggen. Na dat je dit hebt gedaan krijg je een popup van google dit mag je aanvinken en op oke drukken. Je wordt terug herleidt naar de applicatie.
+
+![altijd teostaan](https://github.com/user-attachments/assets/f8437473-637b-46e2-bd13-42506bd56cc5)
+
+
+11. Nu zou je ongeveer dit scherm moeten hebben. Rechstboven staan je initialen van je account , dit betekent dat je bent ingelogd.
+
+![ingelogd](https://github.com/user-attachments/assets/6fef8ac5-4a8c-4a57-949d-5c8ea22bd217)
+
 
 3.Basis Commando's
 
