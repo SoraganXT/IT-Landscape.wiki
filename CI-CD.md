@@ -38,7 +38,7 @@ Hier ga ik je uitleggen hoe je CI/CD moet implementeren.
 
 ![cicd10](https://github.com/user-attachments/assets/9ecb9eab-2c35-473a-bc76-87af28360b3a)
 
-8. nu mag je terug naar visual studio gaan, en gaan we de Build.YML file aanpassen
+8. nu mag je terug naar visual studio gaan, en gaan we de Build.YML file aanpassen, zorg ervoor dat je `aerjenflaming` aanpast naar jou docker username
 
 `name: Publish Docker image`
 
