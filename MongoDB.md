@@ -99,7 +99,7 @@ Zoals eerder al gezegd is het geen database met relaties. hierdoor kun je ook ge
 
 2. dit commando start de mongodb container
 
-![mongodb11](https://github.com/user-attachments/assets/8a45f751-09bd-483a-b9c0-210b7d6438db)
+![{25575665-1990-49F0-BC9E-659B0726A342}](https://github.com/user-attachments/assets/917b1778-cd71-4b3a-a5c8-660a76580d81)
 
 3. dit commando herstart de mongodb container
 
