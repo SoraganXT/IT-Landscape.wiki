@@ -1,7 +1,7 @@
 ![image](https://github.com/user-attachments/assets/1acf6e4b-f13c-4635-93c8-dbabab48dd7d)
 
 
-##Welkom
+## Welkom
 
 welkom bij mijn wiki voor IT-landscape.
 
