@@ -1,5 +1,8 @@
 ## inleiding tot MongoDB
-//foto mongo DB
+
+![image](https://github.com/user-attachments/assets/30dafd76-d96d-42bd-991c-9b8acff045d0)
+
+
 Wat is MongoDB?
 
 MongoDB is een database dat geen sql gebruikt. Het is dus niet hetzelfde als mysql. In plaats van een databse met relaties,
