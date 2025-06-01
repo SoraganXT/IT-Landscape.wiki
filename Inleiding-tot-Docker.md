@@ -19,7 +19,7 @@ Deze punten zullen we bespreken in deze wiki:
 
 Docker is een platform waarmee ontwikkelaars applicaties in zogeheten containers kunnen draaien. Zo een container bevat alles wat een app nodig heeft  code, instellingen en bibliotheken ,zodat deze overal op dezelfde manier werkt. Dit voorkomt problemen door verschillen in omgevingen, zoals softwareversies.
 
-Containers zijn lichtgewicht, starten snel en gebruiken minder geheugen dan traditionele virtuele machines. Je kunt meerdere containers tegelijk draaien, volledig geïsoleerd van elkaar. Ook het delen en verplaatsen van containers is eenvoudig, wat goed is voor moderne softwareontwikkeling.
+Je kunt meerdere containers tegelijk draaien, volledig geïsoleerd van elkaar. Ook het delen en verplaatsen van containers is eenvoudig, wat goed is voor moderne softwareontwikkeling.
 
 Docker werd in 2008 bedacht onder naam dotCloud en in 2013 werd het docker genoemd na een samenwerking met redhat.  Grote bedrijven als Microsoft en Amazon sloten zich al snel aan. Sinds 2019 richt Docker zich op tools voor ontwikkelaars, zoals Docker Desktop en Docker Hub.
 
