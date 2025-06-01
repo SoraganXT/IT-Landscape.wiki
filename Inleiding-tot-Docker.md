@@ -131,6 +131,12 @@ Nu gaan we het hebben over wat basiscommando' die je helpen met docker werken.
 
 ---
 
+6. In de docker desktop kan je heel simpel een container starten, stoppen of verwijderen
+
+![{E739C8F0-6A48-4406-BF82-EEDB786C7698}](https://github.com/user-attachments/assets/90a778eb-d3c4-4a3d-b4e6-df47e8b6c990)
+
+---
+
 ## Dockerfile
 Een dockerfile is een text bestand die je kan aanmaken in visual studio code. het doel van dit text-bestand is om als een blueprint zicht te gedragen.
 Hierin bevat dus informatie :
