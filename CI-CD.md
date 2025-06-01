@@ -30,31 +30,31 @@ Hier ga ik je uitleggen hoe je CI/CD moet implementeren.
 
 ![image](https://github.com/user-attachments/assets/de9519f7-72f8-4982-8bb6-c975137e6fc0)
 
-
+---
 
 4. ga naar Actions
 
 ![cicd7](https://github.com/user-attachments/assets/df6a60fc-84ed-40c3-b1a2-984eedd101b1)
 
-
+---
 
 5. en maak dan een nieuwe repository secret aan
 
 ![cicd8](https://github.com/user-attachments/assets/1f6e992a-e780-453f-8e30-c1afb35cfc58)
 
-
+---
 
 6. in deze secret moet je als naam `DOCKER_USERNAME` typen , en als secret je docker account naam.
 
 ![cicd9](https://github.com/user-attachments/assets/c1510526-e9b4-46b9-a3b8-9dc19b9869eb)
 
-
+---
 
 7. maak ook een `DOCKER_PASSWORD` aan en hier moet je wachtwoord staan van je docker account.
 
 ![cicd10](https://github.com/user-attachments/assets/9ecb9eab-2c35-473a-bc76-87af28360b3a)
 
-
+---
 
 8. nu mag je terug naar visual studio gaan, en gaan we de Build.YML file aanpassen, zorg ervoor dat je `aerjenflaming` aanpast naar jou docker username
 
@@ -119,13 +119,13 @@ Hier ga ik je uitleggen hoe je CI/CD moet implementeren.
 
 ![cicd11](https://github.com/user-attachments/assets/e4c474d0-32dd-4edc-b526-12257bb4089d)
 
-
+---
 
 9. Nu dat deze is aangepast , moet je dit pushen via de git bash.
 
 ![{BD7C20BE-4A02-4F83-A26E-6FE1CA409025}](https://github.com/user-attachments/assets/094bc6b6-8807-4974-b481-08622992a7f4)
 
-
+---
 
 10. eens dit gedaan is kun je in je github naar actions gaan, hier moet je ongeveer een minuutje wachten tot dat de tests gedaan zijn.
 
@@ -133,7 +133,7 @@ Als alles goed gaat zal er een blauw of groen bolletje tevoorschijn komen. als d
 
 ![cicd12](https://github.com/user-attachments/assets/6762b019-963d-42d4-92b0-9964a4f25288)
 
-
+---
 
 
 Ik hoop dat ik je meer uitleg heb kunnen geven over CI/CD
