@@ -6,7 +6,7 @@ Dit proces zorgt ervoor dat de code automatisch wordt gebouwd en getest,zodat je
 
 Het grote voordeel van CI/CD is dat je geen tester team nodig meer hebt. hierdoor kan de developement veel sneller gaan.
 
-
+---
 
 ## stappeplan werking CI/CD
 
@@ -18,13 +18,13 @@ Hier ga ik je uitleggen hoe je CI/CD moet implementeren.
 
 ![cicd1](https://github.com/user-attachments/assets/960528f0-cd53-453a-b0ee-e41af0a52aec)
 
-
+---
 
 2. open je folder in visual studio code
 
 ![cicd5](https://github.com/user-attachments/assets/23f703a9-59fe-414c-becd-b0b3f4911b07)
 
-
+---
 
 3. laat dit open staan, maar ga eerst naar je github repository en naar settings
 
