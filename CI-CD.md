@@ -63,7 +63,7 @@ Hier ga ik je uitleggen hoe je CI/CD moet implementeren.
 
 8. nu mag je terug naar visual studio gaan, en gaan we de Build.YML file aanpassen, zorg ervoor dat je `aerjenflaming` aanpast naar jou docker username
 
-`name: Publish Docker image`
+`name: Docker image`
 
 `on:`
 
@@ -75,18 +75,18 @@ Hier ga ik je uitleggen hoe je CI/CD moet implementeren.
 
   `push_to_registry:`
 
-    `name: Push Docker image to Docker Hub`
+    `name: Push to Docker hub`
 
     `runs-on: ubuntu-latest`
 
     `steps:`
 
-      `- name: Check out the repo`
+      `- name: in the repository`
 
         `uses: actions/checkout@v3`
 
       
-      `- name: Log in to Docker Hub`
+      `- name: logging in to Docker Hub`
 
         `uses: docker/login-action@v3`
 
@@ -96,7 +96,7 @@ Hier ga ik je uitleggen hoe je CI/CD moet implementeren.
 
           `password: ${{ secrets.DOCKER_PASSWORD }}`
 
-      `- name: Extract metadata (tags, labels) for Docker`
+      `- name: docker metadata extraction`
 
         `id: meta`
 
@@ -107,7 +107,7 @@ Hier ga ik je uitleggen hoe je CI/CD moet implementeren.
           `images: aerjenflaming/testjodejsapp`
 
       
-      `- name: Build and push Docker image`
+      `- name: docker image building and pushing`
 
         `uses: docker/build-push-action@ad44023a93711e3deb337508980b4b5e9bcdc5dc`
 
@@ -122,7 +122,7 @@ Hier ga ik je uitleggen hoe je CI/CD moet implementeren.
           `labels: ${{ steps.meta.outputs.labels }}`
 
 
-![cicd11](https://github.com/user-attachments/assets/e4c474d0-32dd-4edc-b526-12257bb4089d)
+![{AAA2109B-315A-4125-8EC0-E87B92D7F280}](https://github.com/user-attachments/assets/90dbad1f-81d6-49eb-ba01-da260addc334)
 
 ---
 
