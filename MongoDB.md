@@ -32,7 +32,7 @@ Zoals eerder al gezegd is het geen database met relaties. hierdoor kun je ook ge
 
 - Mobiele apps zoals notities
 
--Sommige CMS'es
+- Sommige CMS'es
 
 ---
 
