@@ -1,3 +1,8 @@
+
+![image](https://github.com/user-attachments/assets/61887f06-43c0-415a-bb9c-d06ec28ec87d)
+
+
+
 ## Wat is CI/CD en wat zijn de voordelen
 
 Het is een geautomatiseerd proces dat wordt gestart zodra je code pusht.
