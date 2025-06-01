@@ -10,9 +10,12 @@ ik vind wordpress een hele handige tool voor websites mee te maken. het is een h
 omdat het zo gebruiksvriendelijk is , wordt wordpress heel veel gebruikt en zijn heel veel websites op het internet hierop gemaakt.
 
 bijvoorbeeld:
--CNN
--Spotify
--TED
+
+- CNN
+
+- Spotify
+
+- TED
 
 Ook biedt wordpress een gemakkelijke toegankelijkheid naar Docker toe en hebben ze ook veel plugins.
 
