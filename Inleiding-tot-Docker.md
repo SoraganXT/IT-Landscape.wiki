@@ -16,6 +16,7 @@ Deze punten zullen we bespreken in deze wiki:
 ---
 
 1.Inleiding tot Docker
+
 Docker is een platform waarmee ontwikkelaars applicaties in zogeheten containers kunnen draaien. Zo een container bevat alles wat een app nodig heeft  code, instellingen en bibliotheken ,zodat deze overal op dezelfde manier werkt. Dit voorkomt problemen door verschillen in omgevingen, zoals softwareversies.
 
 Containers zijn lichtgewicht, starten snel en gebruiken minder geheugen dan traditionele virtuele machines. Je kunt meerdere containers tegelijk draaien, volledig geïsoleerd van elkaar. Ook het delen en verplaatsen van containers is eenvoudig, wat goed is voor moderne softwareontwikkeling.
