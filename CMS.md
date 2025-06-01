@@ -1,3 +1,8 @@
+
+![image](https://github.com/user-attachments/assets/72d86edf-d917-4475-acf1-625d837c5a72)
+
+
+
 ## Waarom wordpress
 
 Ik heb al ervaring met wordpress, omdat ik er vroeger veel heb mee gewerkt.
